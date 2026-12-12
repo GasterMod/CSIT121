@@ -1,0 +1,132 @@
+body {
+    background-image: url('images/bg.png');
+    background-color: black;
+    padding-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: sans-serif;
+
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.large-text {
+    font-size: 24px;
+}
+.small-text {
+    font-size: 12px;
+}
+article, aside {
+    flex: 1;
+    padding: 10px;
+    margin: 10px;
+}
+nav ul{
+    list-style: none;
+    display:flex;
+    flex-direction: column;
+    padding: 0px;
+    margin: 0px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    font-size: 17px;
+}
+h3, p, li, label, legend, caption, footer {
+    color: white;
+}
+h2 {
+    background: white;
+    color: black;
+}
+h1 {
+    background: white;
+    color: black;
+    font-size: 40px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+a {
+    color: cyan;
+}
+@media (min-width: 768px) {
+    nav[aria-label="mobile-navigation"] {display: none;}
+    .container {
+        flex-direction: row;
+    }
+}
+tr:nth-child(even) {
+    background-color: gray;
+}
+tr:nth-child(odd) {
+    background-color: #A9A9A9;
+}
+.navbar {
+    background-color: white;
+    overflow: hidden;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Style the links inside the navigation bar */
+.navbar a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.navbar a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Add a green background color to the active link */
+.navbar a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+.navbar .icon {
+    display: none;
+}
+@media screen and (max-width: 600px) {
+    .navbar a:not(:first-child) {display: none;}
+    .navbar a.icon {
+        float: right;
+        display: block;
+    }
+}
+@media screen and (max-width: 600px) {
+    .navbar.responsive a.icon {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+    .navbar.responsive a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+}
+#post2tag p {
+color: orange;
+}
+.post2class {
+    color: yellow;
+}
+.stack {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
